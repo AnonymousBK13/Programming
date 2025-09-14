@@ -1,0 +1,82 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Simple Age Validator", "Simple Age Validator\Simple Age Validator.csproj", "{0BB138AD-4E2F-4DAE-A40F-240679A5F9EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OddOrEvenNumberChecker", "OddOrEvenNumberChecker\OddOrEvenNumberChecker.csproj", "{13D2EACD-E892-49E7-BE33-902B26BB88B5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PositiveNegativeOrZero", "PositiveNegativeOrZero\PositiveNegativeOrZero.csproj", "{41BFB363-E73B-4076-AD9D-785CCC78538A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleCalculator", "SimpleCalculator\SimpleCalculator.csproj", "{5497100A-19DB-4033-87DE-63A657386377}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaximumOfThreeNumbers", "MaximumOfThreeNumbers\MaximumOfThreeNumbers.csproj", "{1F7DD140-D2B7-4543-9513-1E64BCC08705}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GradeCalculator", "GradeCalculator\GradeCalculator.csproj", "{EE278F4D-EE7C-48A7-B2F6-5F1543578936}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeapYearChecker", "LeapYearChecker\LeapYearChecker.csproj", "{F536EF70-045D-423E-A1FD-39586E72EEAC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DayOfTheWeekCalculator", "DayOfTheWeekCalculator\DayOfTheWeekCalculator.csproj", "{6AF54B44-7CC6-460D-BBDA-96E3E9FF54B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnhancedGradeCalculator", "EnhancedGradeCalculator\EnhancedGradeCalculator.csproj", "{8EFFEAE3-4A16-437D-A167-A5F024C87F08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BasicPasswordValidator", "BasicPasswordValidator\BasicPasswordValidator.csproj", "{3C7DF1B6-586B-43B7-993A-E40E2EF01A30}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TriangleTypeChecker", "TriangleTypeChecker\TriangleTypeChecker.csproj", "{3453B1E0-2700-4C3D-B537-8F1F252B4431}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ATMWithdrawalValidator", "ATMWithdrawalValidator\ATMWithdrawalValidator.csproj", "{A003C90E-3058-4FF6-B04B-695D074D873F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0BB138AD-4E2F-4DAE-A40F-240679A5F9EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BB138AD-4E2F-4DAE-A40F-240679A5F9EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BB138AD-4E2F-4DAE-A40F-240679A5F9EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BB138AD-4E2F-4DAE-A40F-240679A5F9EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13D2EACD-E892-49E7-BE33-902B26BB88B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13D2EACD-E892-49E7-BE33-902B26BB88B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13D2EACD-E892-49E7-BE33-902B26BB88B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13D2EACD-E892-49E7-BE33-902B26BB88B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{41BFB363-E73B-4076-AD9D-785CCC78538A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41BFB363-E73B-4076-AD9D-785CCC78538A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41BFB363-E73B-4076-AD9D-785CCC78538A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41BFB363-E73B-4076-AD9D-785CCC78538A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5497100A-19DB-4033-87DE-63A657386377}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5497100A-19DB-4033-87DE-63A657386377}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5497100A-19DB-4033-87DE-63A657386377}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5497100A-19DB-4033-87DE-63A657386377}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F7DD140-D2B7-4543-9513-1E64BCC08705}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F7DD140-D2B7-4543-9513-1E64BCC08705}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F7DD140-D2B7-4543-9513-1E64BCC08705}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F7DD140-D2B7-4543-9513-1E64BCC08705}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE278F4D-EE7C-48A7-B2F6-5F1543578936}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE278F4D-EE7C-48A7-B2F6-5F1543578936}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE278F4D-EE7C-48A7-B2F6-5F1543578936}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE278F4D-EE7C-48A7-B2F6-5F1543578936}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F536EF70-045D-423E-A1FD-39586E72EEAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F536EF70-045D-423E-A1FD-39586E72EEAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F536EF70-045D-423E-A1FD-39586E72EEAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F536EF70-045D-423E-A1FD-39586E72EEAC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AF54B44-7CC6-460D-BBDA-96E3E9FF54B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AF54B44-7CC6-460D-BBDA-96E3E9FF54B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AF54B44-7CC6-460D-BBDA-96E3E9FF54B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AF54B44-7CC6-460D-BBDA-96E3E9FF54B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8EFFEAE3-4A16-437D-A167-A5F024C87F08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EFFEAE3-4A16-437D-A167-A5F024C87F08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EFFEAE3-4A16-437D-A167-A5F024C87F08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EFFEAE3-4A16-437D-A167-A5F024C87F08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C7DF1B6-586B-43B7-993A-E40E2EF01A30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C7DF1B6-586B-43B7-993A-E40E2EF01A30}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C7DF1B6-586B-43B7-993A-E40E2EF01A30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C7DF1B6-586B-43B7-993A-E40E2EF01A30}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3453B1E0-2700-4C3D-B537-8F1F252B4431}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3453B1E0-2700-4C3D-B537-8F1F252B4431}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3453B1E0-2700-4C3D-B537-8F1F252B4431}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3453B1E0-2700-4C3D-B537-8F1F252B4431}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A003C90E-3058-4FF6-B04B-695D074D873F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A003C90E-3058-4FF6-B04B-695D074D873F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A003C90E-3058-4FF6-B04B-695D074D873F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A003C90E-3058-4FF6-B04B-695D074D873F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
